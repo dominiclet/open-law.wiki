@@ -1,6 +1,6 @@
 # Javascript
 ## index.js
-The "component" associated with index.js should be named [name]Page to indicate that it is a "page".
+The "component" associated with `index.js` should be named `[name]Page` to indicate that it is a "page".
 
 # Python
 
