@@ -1,3 +1,26 @@
 # Front-end
 
 # Back-end
+## Storing case summary info
+    {
+        name: [case-name],
+        citation: [**Array** of citations],
+        link: [Link to PDF at Singapore law watch],
+        tag: [**Array** of tags],
+        facts: {
+            sub-fact-1: {
+                title: [title of sub-fact],
+                content: [content of sub-fact]
+            },
+            ...
+        },
+        holding: {
+            sub-holding-1: {
+                title: [title of sub-holding],
+                content: [content of sub-holding],
+                tag: [**Array** of tags],
+                ratio: [Boolean where true=ratio false=obiter]
+            },
+            ...
+        }
+    }
