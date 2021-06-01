@@ -7,22 +7,22 @@
         citation: [**Array** of citations],
         link: [Link to PDF at Singapore law watch],
         tag: [**Array** of tags],
-        facts: {
-            sub-fact-1: {
+        facts: [ *This is an array of Objects*
+            {
                 title: [title of sub-fact],
                 content: [content of sub-fact]
             },
             ...
-        },
-        holding: {
-            sub-holding-1: {
+        ],
+        holding: [ *This is an array of Objects*
+            {
                 title: [title of sub-holding],
                 content: [content of sub-holding],
                 tag: [**Array** of tags],
                 ratio: [Boolean where true=ratio false=obiter]
             },
             ...
-        }
+        ]
     }
 
 To do:
