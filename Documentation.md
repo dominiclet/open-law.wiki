@@ -7,6 +7,7 @@
         citation: [**Array** of citations],
         link: [Link to PDF at Singapore law watch],
         tag: [**Array** of tags],
+        lastEdit: [time of last edit],
         facts: [ *This is an array of Objects*
             {
                 title: [title of sub-fact],
