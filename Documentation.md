@@ -28,3 +28,11 @@
 
 To do:
 * Paragraph numbers and nesting within content
+
+## Storing user data
+    {
+        "name": [name],
+        "year": [academic year],
+        "username": [username],
+        "password": [password]
+    }
