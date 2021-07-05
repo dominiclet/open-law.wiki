@@ -8,6 +8,7 @@
         link: [Link to PDF at Singapore law watch],
         tag: [**Array** of tags],
         lastEdit: [time of last edit],
+        lastEditBy: [username of person of last edit],
         facts: [ *This is an array of Objects*
             {
                 title: [title of sub-fact],
@@ -20,7 +21,7 @@
                 title: [title of sub-holding],
                 content: [content of sub-holding],
                 tag: [**Array** of tags],
-                ratio: [Boolean where true=ratio false=obiter]
+                ratio: [int where 0=obiter, 1=ratio, 2=not sure]
             },
             ...
         ]
