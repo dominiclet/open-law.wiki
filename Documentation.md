@@ -24,7 +24,8 @@
                 ratio: [int where 0=obiter, 1=ratio, 2=not sure]
             },
             ...
-        ]
+        ],
+        issues: [ *An array of strings*]
     }
 
 To do:
