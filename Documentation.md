@@ -44,7 +44,7 @@ To do:
 ### Each recent_edit is stored like this
 
     {
-        "case_id": [case ID],
-        "case_name": [case name],
-        "case_citation": [case citation]
+        "caseId": [case ID],
+        "caseName": [case name],
+        "caseCitation": [case citation]
     }
