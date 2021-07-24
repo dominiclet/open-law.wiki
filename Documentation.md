@@ -36,5 +36,7 @@ To do:
         "name": [name],
         "year": [academic year],
         "username": [username],
-        "password": [password]
+        "password": [password],
+        "email": [email],
+        "recent_edits": [array of info of recently edited cases]
     }
