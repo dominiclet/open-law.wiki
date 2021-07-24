@@ -40,3 +40,11 @@ To do:
         "email": [email],
         "recent_edits": [array of info of recently edited cases]
     }
+
+### Each recent_edit is stored like this
+
+    {
+        "case_id": [case ID],
+        "case_name": [case name],
+        "case_citation": [case citation]
+    }
