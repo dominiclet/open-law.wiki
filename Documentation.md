@@ -39,6 +39,11 @@ To do:
         "password": [password],
         "email": [email],
         "recent_edits": [array of info of recently edited cases]
+        "permissions": {
+            "edit": [bool],
+            "admin": [bool],
+            "mod": [bool]
+        }
     }
 
 ### Each recent_edit is stored like this
