@@ -34,7 +34,7 @@ To do:
 ## Storing user data
     {
         "name": [name],
-        "year": [academic year],
+        "class": [class of year],
         "username": [username],
         "password": [password],
         "email": [email],
