@@ -38,11 +38,15 @@ To do:
         "username": [username],
         "password": [password],
         "email": [email],
-        "recent_edits": [array of info of recently edited cases]
+        "recent_edits": [array of info of recently edited cases],
         "permissions": {
             "edit": [bool],
             "admin": [bool],
             "mod": [bool]
+        },
+        "stats": {
+            "contributions": [number of contributions],
+            "casesCreated": [number of cases created]
         }
     }
 
