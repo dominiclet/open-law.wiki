@@ -50,6 +50,12 @@ To do:
         }
     }
 
+### Each contributions is stored like this
+
+    {
+        [category]: [number of contributions]
+    }
+
 ### Each recent_edit is stored like this
 
     {
