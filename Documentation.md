@@ -46,8 +46,10 @@ To do:
         },
         "stats": {
             "contributions": [number of contributions],
-            "casesCreated": [number of cases created]
-        }
+            "casesCreated": [number of cases created],
+            "topReplied": [array of cases that user replied the most]
+        },
+        "badges": [array of badges]
     }
 
 ### Each contributions is stored like this
