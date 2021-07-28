@@ -47,7 +47,8 @@ To do:
         "stats": {
             "contributions": [number of contributions],
             "casesCreated": [number of cases created],
-            "topReplied": [array of cases that user replied the most]
+            "topReplied": [array of cases that user replied the most],
+            "forumCount": [number of forum posts]
         },
         "badges": [array of badges]
     }
