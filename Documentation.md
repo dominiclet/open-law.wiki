@@ -50,7 +50,8 @@ To do:
             "topReplied": [array of cases that user replied the most],
             "forumCount": [number of forum posts]
         },
-        "badges": [array of badges]
+        "badges": [array of badges],
+        "lastLogin": [Date of last login]
     }
 
 ### Each contributions is stored like this
