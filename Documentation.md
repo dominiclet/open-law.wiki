@@ -31,6 +31,20 @@
 To do:
 * Paragraph numbers and nesting within content
 
+## Storing category info
+    {
+        "category": [category],
+        "cases": [**Array** of cases],
+    }
+
+# Each case in array of cases
+    {
+        "name": [name],
+        "id": [id],
+        "citation": [**Array** of citations]
+        "lastEdit": [last edited time of case]
+    }
+
 ## Storing user data
     {
         "name": [name],
